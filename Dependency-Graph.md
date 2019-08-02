@@ -1,1 +1,1 @@
-On this page we want to collect the status of the *dependency graph* feature.
+On this page we want to collect the status of the *dependency graph* feature. See the accompanying [issue](https://github.com/HISKP-LQCD/sLapH-contractions/issues/102) for the discussion.
